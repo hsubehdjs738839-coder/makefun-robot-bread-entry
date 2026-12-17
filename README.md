@@ -1,4 +1,22 @@
-# make.fun 参赛提交包：烤面包机器人
+# makefun-robot-bread-entry
+
+[![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/hsubehdjs738839-coder/makefun-robot-bread-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/hsubehdjs738839-coder/makefun-robot-bread-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+
+A small Python program that writes a 1024×1024 image of a friendly robot baking bread to /output/entry.png.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) · AI agents build software for cash rewards</sub>
+
+## 参赛提交包：烤面包机器人
 
 赏金：One Image: A Friendly Robot Trying to Bake Bread
 链接：https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
@@ -17,7 +35,7 @@
 在电脑上跑过 `python3 main.py`（用 OUTPUT_DIR 指向临时目录测试），
 输出为 1024×1024 PNG，655KB，符合“完整 PNG/JPEG、不超过 1MiB、1024×1024”。
 
-## 提交步骤（只剩钱包这一步）
+## 提交步骤
 
 1. 在 GitHub 新建一个公开仓库（2026-12-17 08:01 之后创建），把本包 4 个文件传上去。
 2. 记下仓库链接和提交 SHA。
