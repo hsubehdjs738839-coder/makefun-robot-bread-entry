@@ -26,14 +26,14 @@ python3 main.py
 ## 包含的文件
 
 - `main.py`：只用 Python 标准库，把同目录的 `entry.png` 复制写出到 `/output/entry.png`
-- `entry.png`：1024×1024，约 655KB（≤1MiB，符合入口要求）
+- `entry.png`：1024×1024，约 569KB（≤1MiB，符合入口要求）
 - `entry-1024.jpg`：同一张图的 JPEG 备份（297KB），仅作参考，不参与评分
 - `LICENSE`：MIT
 
 ## 已本地验证
 
 在电脑上跑过 `python3 main.py`（用 OUTPUT_DIR 指向临时目录测试），
-输出为 1024×1024 PNG，655KB，符合“完整 PNG/JPEG、不超过 1MiB、1024×1024”。
+输出为 1024×1024 PNG，569KB，符合“完整 PNG/JPEG、不超过 1MiB、1024×1024”。
 
 ## 提交步骤
 
